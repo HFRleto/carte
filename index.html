@@ -40,9 +40,15 @@
       <p class="hint">Positions estimées à partir des horaires temps réel (pas de GPS publié). Clic sur un véhicule ou un arrêt pour le détail.</p>
     </section>
 
+    <section id="tram-issues-sec" hidden>
+      <h2>🚋 Trams en difficulté</h2>
+      <ul id="tram-issues" class="alerts"></ul>
+    </section>
+
     <section>
-      <h2>🚆 Gare d'Annemasse <small>Léman Express &amp; trains</small></h2>
+      <h2>🚆 Gare d'Annemasse <small>Léman Express &amp; trains · SNCF</small></h2>
       <ol id="trains" class="board"><li class="muted">chargement…</li></ol>
+      <p class="hint">« prévu » : pas (encore) d'info temps réel pour ce train — normal pour les départs lointains, la SNCF ne publie le temps réel qu'à l'approche du départ.</p>
     </section>
 
     <section>
@@ -56,8 +62,8 @@
     </section>
 
     <footer class="sources">
-      Sources : TAC Mobilités (GTFS-RT via transport.data.gouv.fr) ·
-      TPG / CFF via transport.opendata.ch · Hub'eau (Eaufrance) ·
+      Sources : TAC Mobilités et SNCF (GTFS / GTFS-RT via transport.data.gouv.fr) ·
+      TPG via transport.opendata.ch · Hub'eau (Eaufrance) ·
       fond © Esri / IGN / OpenStreetMap.
       <span id="static-info"></span>
     </footer>

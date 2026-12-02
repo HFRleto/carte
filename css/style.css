@@ -12,6 +12,7 @@
   --d-3: #e8730c;
   --d-5: #d6304a;
   --tram: #8a2be2;
+  --train: #c8102e;
   --accent: #d6304a;
 }
 @media (prefers-color-scheme: dark) {
@@ -136,6 +137,16 @@ section { padding: 12px 0; border-top: 1px solid var(--line); }
 }
 .veh.waiting { opacity: .55; }
 .veh.tram { border-radius: 7px; width: 30px; height: 22px; }
+.veh.train { border-radius: 4px; width: 36px; height: 22px; font-size: 10.5px; }
+.board li.canceled .t, .board li.canceled .dest { text-decoration: line-through; opacity: .6; }
+.pop .board li { grid-template-columns: 40px 46px 1fr auto; font-size: 12px; }
+.veh.stuck { animation: stuck 1s ease-in-out infinite alternate; }
+.veh.stale { opacity: .6; border-style: dashed; }
+@keyframes stuck { from { box-shadow: 0 0 0 0 rgba(214,48,74,.7); } to { box-shadow: 0 0 0 7px rgba(214,48,74,0); } }
+@media (prefers-reduced-motion: reduce) { .veh.stuck, .live-dot { animation: none; } }
+.pop .warn { color: #d6304a; font-weight: 600; margin-top: 3px; }
+.pop .evo { font-size: 11.5px; margin-top: 4px; }
+#tram-issues-sec[hidden] { display: none; }
 .leaflet-marker-icon:hover .veh { transform: scale(1.25); }
 
 .leaflet-popup-content { font: 13px/1.4 system-ui, sans-serif; margin: 10px 12px; min-width: 190px; }
